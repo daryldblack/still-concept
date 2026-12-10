@@ -145,8 +145,6 @@ h1{font-size:clamp(3.1rem,13.6vw,4.4rem);line-height:.95;letter-spacing:-.025em}
 .perks dt{flex:0 1 44%}
 .promises{display:grid;grid-template-columns:1fr 1fr;gap:1.1rem 1rem;margin-top:2.5rem;text-align:center;font:500 1.25rem/1.25 var(--serif);color:var(--ink)}
 .pricing-foot{display:grid;justify-items:center;gap:1.75rem;margin-top:3rem;text-align:center}
-.menu-thumb{display:flex;align-items:center;gap:1rem;color:var(--ink);font-weight:500;text-underline-offset:.3em;text-decoration-color:var(--gold)}
-.menu-thumb img{width:4.5rem;border:1px solid var(--line)}
 
 /* story */
 .story{padding-block:var(--gap);display:grid;gap:2.75rem}
@@ -259,7 +257,7 @@ blockquote{font:italic 500 clamp(1.9rem,3.4vw,2.75rem)/1.15 var(--serif);color:v
   .charms dl>div+div,.charms dl>div:last-child{border-left:1px solid var(--line)}
   .more{grid-template-columns:1fr 1.4fr}
   .more>.plist{padding:2.25rem 2.25rem 1.25rem}
-  .pricing-foot{grid-template-columns:auto auto 1fr;gap:3rem;align-items:center;text-align:left}
+  .pricing-foot{grid-template-columns:auto 1fr;gap:3rem;align-items:center;text-align:left}
   .pricing-foot .script{justify-self:end}
   .story{grid-template-columns:1fr 1.1fr;gap:clamp(3rem,8vw,8rem);align-items:center}
   .story-photo{margin:0}
