@@ -68,7 +68,7 @@
   const fallbackHero = why => {
     stage.classList.remove('live'); stage.dataset.mode = why;
     $$('source', stage).forEach(s => s.remove());
-    $('.poster').src = phone ? 'img/hand-bracelet-v2-m.webp' : 'img/hand-bracelet-v2.webp';
+    $('.poster').src = phone ? 'img/hand-bracelet-v2-m.webp?v=20261210b' : 'img/hand-bracelet-v2.webp?v=20261210b';
   };
   const fallbackStudio = why => {
     if (!studioStage) return;
@@ -121,7 +121,7 @@
       fallbackStudio('no-webgl');
       return;
     }
-    import('./hero.js').then(m => {
+    import('./hero.js?v=20261210b').then(m => {
       window.__chain = m.start(canvas, {
         phone,
         onReady: () => { stage.classList.add('live'); stage.dataset.mode = 'webgl'; },
