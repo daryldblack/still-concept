@@ -434,7 +434,7 @@ export function start(canvas, { phone = false, onReady, onLost } = {}) {
       else { lost = true; onLost && onLost(); }
     };
     img.onerror = () => { lost = true; onLost && onLost(); };
-    img.src = phone ? 'img/hand-bracelet-v2-m.webp' : 'img/hand-bracelet-v2.webp';
+    img.src = phone ? 'img/hand-bracelet-v2-m.webp?v=20261210b' : 'img/hand-bracelet-v2.webp?v=20261210b';
   }
 
   const poster = document.querySelector('.poster');
