@@ -8,8 +8,8 @@ const TAU = Math.PI * 2;
 const PLANE_SIZE = 3.2;
 const ADDITIVE_BLENDING = 2; // THREE.AdditiveBlending
 // UV coordinates on the 1:1 real-arm photograph (Three.js v=0 bottom, v=1 top):
-// double-triangle charm (0.595, 0.415), star charm (0.553, 0.386), fine chain weld join (0.625, 0.468)
-const WELD_UV = { u: 0.625, v: 0.468 };
+// minimalist round gold disc (0.602, 0.410), fine chain weld join just above disc (0.628, 0.455)
+const WELD_UV = { u: 0.628, v: 0.455 };
 const WELD_BLOOM_DURATION = 1.85;
 
 function clamp(v, lo, hi) { return v < lo ? lo : v > hi ? hi : v; }
@@ -434,7 +434,7 @@ export function start(canvas, { phone = false, onReady, onLost } = {}) {
       else { lost = true; onLost && onLost(); }
     };
     img.onerror = () => { lost = true; onLost && onLost(); };
-    img.src = phone ? 'img/hand-bracelet-v2-m.webp?v=20261210b' : 'img/hand-bracelet-v2.webp?v=20261210b';
+    img.src = phone ? 'img/hand-bracelet-v2-m.webp?v=20261210c' : 'img/hand-bracelet-v2.webp?v=20261210c';
   }
 
   const poster = document.querySelector('.poster');
